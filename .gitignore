@@ -1,0 +1,11 @@
+venv
+samsum-test.csv
+samsum-train.csv
+samsum-validation.csv
+results
+__pycache__
+.ipynb_checkpoints
+.vscode
+.virtual_documents
+anaconda_projects
+saved_summary_model
